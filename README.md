@@ -877,25 +877,25 @@ If you use this work in your research, please cite:
 **GitHub**: [@Ashishkaus04](https://github.com/Ashishkaus04)
 
 **Project Link**: [https://github.com/Ashishkaus04/AdversarialShield](https://github.com/Ashishkaus04/AdversarialShield)
-
+**Deployed Link**: [https://adversarialshield.streamlit.app/](https://adversarialshield.streamlit.app/)
 ---
 
 ## ⭐ Star History
 
 If you find this project useful, please consider giving it a star! ⭐
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/adversarialshield&type=Date)](https://star-history.com/#yourusername/adversarialshield&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Ashishkaus04/AdversarialShield&type=Date)](https://star-history.com/#Ashishkaus04/AdversarialShield&Date)
 
 ---
 
 ## 📊 Project Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/adversarialshield?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/adversarialshield?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/adversarialshield?style=social)
+![GitHub stars](https://img.shields.io/github/stars/Ashishkaus04/AdversarialShield?style=social)
+![GitHub forks](https://img.shields.io/github/forks/Ashishkaus04/AdversarialShield?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/Ashishkaus04/AdversarialShield?style=social)
 
-![Lines of Code](https://img.shields.io/tokei/lines/github/yourusername/adversarialshield)
-![Code Size](https://img.shields.io/github/languages/code-size/yourusername/adversarialshield)
+![Lines of Code](https://img.shields.io/tokei/lines/github/Ashishkaus04/AdversarialShield)
+![Code Size](https://img.shields.io/github/languages/code-size/Ashishkaus04/AdversarialShield)
 ![Last Commit](https://img.shields.io/github/last-commit/yourusername/adversarialshield)
 
 ---
