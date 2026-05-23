@@ -876,8 +876,10 @@ If you use this work in your research, please cite:
 **LinkedIn**: [Ashish Kaushik](https://www.linkedin.com/in/ashishkaus04/)  
 **GitHub**: [@Ashishkaus04](https://github.com/Ashishkaus04)
 
-**Project Link**: [https://github.com/Ashishkaus04/AdversarialShield](https://github.com/Ashishkaus04/AdversarialShield)
+**Project Link**: [https://github.com/Ashishkaus04/AdversarialShield](https://github.com/Ashishkaus04/AdversarialShield)   
+
 **Deployed Link**: [https://adversarialshield.streamlit.app/](https://adversarialshield.streamlit.app/)
+
 ---
 
 ## ⭐ Star History
@@ -894,7 +896,7 @@ If you find this project useful, please consider giving it a star! ⭐
 ![GitHub forks](https://img.shields.io/github/forks/Ashishkaus04/AdversarialShield?style=social)
 ![GitHub watchers](https://img.shields.io/github/watchers/Ashishkaus04/AdversarialShield?style=social)
 
-![Lines of Code](https://img.shields.io/tokei/lines/github/Ashishkaus04/AdversarialShield)
+![Repo Size](https://img.shields.io/github/repo-size/Ashishkaus04/AdversarialShield)
 ![Code Size](https://img.shields.io/github/languages/code-size/Ashishkaus04/AdversarialShield)
 ![Last Commit](https://img.shields.io/github/last-commit/Ashishkaus04/AdversarialShield)
 
