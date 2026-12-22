@@ -126,9 +126,9 @@ This project provides:
 | Defense | Clean | vs FGSM | vs PGD | vs C&W |
 |---------|-------|---------|--------|--------|
 | **No Defense** | 99.98% | 62.97% | 63.64% | 60.32% |
-| **Adversarial Training** | 99.98% | **99.97%** | **99.29%** | 98.0% |
-| **Feature Squeezing** | 99.98% | 85.53% | 86.0% | 84.0% |
-| **Ensemble** | 99.98% | 97.15% | 97.0% | 95.0% |
+| **Adversarial Training** | 99.98% | **99.97%** | **99.29%** | 83.20% |
+| **Feature Squeezing** | 72.24% | 85.53% | 60.33% | 60.33% |
+| **Ensemble** | 99.98% | 97.15% | 96.35% | 83.22% |
 
 ### Gold-Standard Evaluation
 
@@ -568,7 +568,7 @@ final_prediction = majority_vote(predictions)
 - **Results**:
   - vs FGSM: 99.97% (near-perfect recovery)
   - vs PGD: 99.29%
-  - vs C&W: 98.0%
+  - vs C&W: 83.20%
 - **Trade-off**: Slightly longer training time
 - **Status**: ✅ Most effective defense
 
@@ -577,8 +577,8 @@ final_prediction = majority_vote(predictions)
 - **Computational Cost**: Negligible (preprocessing)
 - **Results**:
   - vs FGSM: 85.53%
-  - vs PGD: 86.0%
-  - vs C&W: 84.0%
+  - vs PGD: 60.33%
+  - vs C&W: 60.33%
 - **Trade-off**: Lower recovery than adversarial training
 - **Status**: ✅ Fast but less effective
 
@@ -587,8 +587,8 @@ final_prediction = majority_vote(predictions)
 - **Weights**: XGBoost (2), Random Forest (1), Neural Network (1)
 - **Results**:
   - vs FGSM: 97.15%
-  - vs PGD: 97.0%
-  - vs C&W: 95.0%
+  - vs PGD: 96.35%
+  - vs C&W: 83.22%
 - **Trade-off**: 3x inference time
 - **Status**: ✅ Good robustness
 
